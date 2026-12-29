@@ -91,7 +91,7 @@ Untuk mengganti foto, ganti file `couple1.jpg`, `couple2.jpg`, atau `couple3.jpg
 ## 📄 Lisensi
 *IKI KHAFI*
  https://github.com/hunters0245
-Proyek ini dibuat untuk tujuan pribadi. Silakan tambahkan lisensi sesuai kebutuhan.
+
 
 ---
 
